@@ -1,0 +1,16 @@
+# build output
+/build/
+*.elf
+*.bin
+*.hex
+*.map
+*.lst
+
+# editor / tooling
+.cache/
+compile_commands.json
+__pycache__/
+*.pyc
+
+# WCH の SDK (make sdk で取得する)
+/sdk/
